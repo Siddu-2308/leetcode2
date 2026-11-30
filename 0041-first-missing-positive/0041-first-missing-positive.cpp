@@ -1,9 +1,21 @@
 class Solution {
 public:
     int firstMissingPositive(vector<int>& nums) {
-        unordered_set<int> s(nums.begin(),nums.end());
-        int a=1;
-        while(s.find(a)!=s.end())a++;
-        return a;
+        int i = 0;
+        int n = nums.size();
+        while (i < n) {
+            long long index = (long long)nums[i] - 1;
+            if (nums[i] > 0 && nums[i] <= n && nums[i] != nums[index]) {
+                swap(nums[i], nums[index]);
+            } else {
+                i++;
+            }
+        }
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]!=i+1){
+                return i+1;
+            }
+        }
+        return n+1;
     }
 };
