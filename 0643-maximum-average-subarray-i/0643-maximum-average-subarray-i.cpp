@@ -12,7 +12,7 @@ public:
             maxSum=max(sum,maxSum);
         }
         maxSum=maxSum/k;
-        return maxSum;
+        return (double)maxSum;
 
     }
 };
