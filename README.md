@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Siddu-2308/leetcode2/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Siddu-2308/leetcode2/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Siddu-2308/leetcode2/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Hash Table
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Siddu-2308/leetcode2/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Siddu-2308/leetcode2/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
 ## Linked List
 |  |
 | ------- |
