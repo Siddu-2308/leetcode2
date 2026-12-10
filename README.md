@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Siddu-2308/leetcode2/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Siddu-2308/leetcode2/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Siddu-2308/leetcode2/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Siddu-2308/leetcode2/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siddu-2308/leetcode2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Siddu-2308/leetcode2/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0234-palindrome-linked-list) |
+| [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -208,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Siddu-2308/leetcode2/tree/master/0155-min-stack) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
