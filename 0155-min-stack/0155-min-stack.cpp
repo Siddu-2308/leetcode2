@@ -6,19 +6,13 @@ private:
 public:
     MinStack() {};
 
-    void push(int value) {
-        if (st.empty()) {
-            minSt.push(value);
+    void push(int val) {
+        st.push(val);
+        if (minSt.empty()) {
+            minSt.push(val);
         } else {
-            // not empty
-            if (minSt.top() < value) {
-                // no update;
-                minSt.push(minSt.top());
-            } else {
-                minSt.push(value);
-            }
+            minSt.push(min(val, minSt.top()));
         }
-        st.push(value);
     }
 
     void pop() {
