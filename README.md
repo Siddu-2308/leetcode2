@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Siddu-2308/leetcode2/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0020-valid-parentheses](https://github.com/Siddu-2308/leetcode2/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Siddu-2308/leetcode2/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/Siddu-2308/leetcode2/tree/master/0242-valid-anagram) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Siddu-2308/leetcode2/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Siddu-2308/leetcode2/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -194,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Siddu-2308/leetcode2/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
