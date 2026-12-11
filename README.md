@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Siddu-2308/leetcode2/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 ## Simulation
 |  |
 | ------- |
@@ -220,4 +222,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
