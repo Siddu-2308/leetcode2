@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/Siddu-2308/leetcode2/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Siddu-2308/leetcode2/tree/master/0704-binary-search) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Two Pointers
 |  |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siddu-2308/leetcode2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Siddu-2308/leetcode2/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
@@ -224,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
