@@ -9,7 +9,9 @@ public:
                 ans[st.top() % n] = nums[i % n];
                 st.pop();
             }
-            st.push(i);
+            // st.push(i);
+            if (i < n)
+                st.push(i); //: only push original indices
         }
         return ans;
     }
