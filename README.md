@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Siddu-2308/leetcode2/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Siddu-2308/leetcode2/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Siddu-2308/leetcode2/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Siddu-2308/leetcode2/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Siddu-2308/leetcode2/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Siddu-2308/leetcode2/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
 ## Floyd's Cycle Finding Algorithm
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Siddu-2308/leetcode2/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Siddu-2308/leetcode2/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
 ## Data Stream
