@@ -8,6 +8,6 @@ public:
                 i++;
             }
         }
-        return (i<s.size())?false:true;
+        return (i==s.size());
     }
 };
