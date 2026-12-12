@@ -3,10 +3,10 @@ public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
         // in 3-sum we fixed i ..
         // in 4-sum we fix both i and j..
-        sort(nums.begin(),nums.end());
+        sort(nums.begin(), nums.end());
         //-2,-1,0,0,1,2
         vector<vector<int>> ans;
-        if(nums.size()<4){
+        if (nums.size() < 4) {
             return {};
         }
         for (int i = 0; i < nums.size() - 3; i++) {
