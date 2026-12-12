@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Siddu-2308/leetcode2/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/Siddu-2308/leetcode2/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0876-middle-of-the-linked-list) |
 ## Sorting
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Siddu-2308/leetcode2/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/Siddu-2308/leetcode2/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/Siddu-2308/leetcode2/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Siddu-2308/leetcode2/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/Siddu-2308/leetcode2/tree/master/0392-is-subsequence) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
 ## Prefix Sum
 |  |
