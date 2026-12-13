@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Siddu-2308/leetcode2/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0904-fruit-into-baskets](https://github.com/Siddu-2308/leetcode2/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Siddu-2308/leetcode2/tree/master/0907-sum-of-subarray-minimums) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Siddu-2308/leetcode2/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Siddu-2308/leetcode2/tree/master/0904-fruit-into-baskets) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Two Pointers
 |  |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Siddu-2308/leetcode2/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Siddu-2308/leetcode2/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Siddu-2308/leetcode2/tree/master/0268-missing-number) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Siddu-2308/leetcode2/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Siddu-2308/leetcode2/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Siddu-2308/leetcode2/tree/master/0904-fruit-into-baskets) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
 |  |
 | ------- |
@@ -192,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Siddu-2308/leetcode2/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Siddu-2308/leetcode2/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/Siddu-2308/leetcode2/tree/master/0724-find-pivot-index) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 ## Bit Manipulation
 |  |
 | ------- |
