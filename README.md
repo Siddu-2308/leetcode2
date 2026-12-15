@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Siddu-2308/leetcode2/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Siddu-2308/leetcode2/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Siddu-2308/leetcode2/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Siddu-2308/leetcode2/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Siddu-2308/leetcode2/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Siddu-2308/leetcode2/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Siddu-2308/leetcode2/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Siddu-2308/leetcode2/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -144,10 +147,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Siddu-2308/leetcode2/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Siddu-2308/leetcode2/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -270,8 +275,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
