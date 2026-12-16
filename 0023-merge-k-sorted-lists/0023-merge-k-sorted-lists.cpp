@@ -21,7 +21,7 @@ public:
 
         for (auto i : lists) {
             if (i != nullptr) {
-                a.push({i->val, i});
+                a.push({i->val, i}); // pushec all heads
             }
         }
 
@@ -30,14 +30,12 @@ public:
             // Get the address of the smallest node
             ListNode* node = a.top().second;
             a.pop();
-
+            tail->next = node;
+            tail = tail->next;
             // Push the successor of the removed node
             if (node->next != nullptr) {
                 a.push({node->next->val, node->next});
             }
-
-            tail->next = node;
-            tail = tail->next;
         }
         return dummy->next;
     }
