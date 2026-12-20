@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Siddu-2308/leetcode2/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddu-2308/leetcode2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Siddu-2308/leetcode2/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
+| [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Math
 |  |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Siddu-2308/leetcode2/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
 | [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
+| [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
 ## Bracket Sequences
 |  |
 | ------- |
