@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Siddu-2308/leetcode2/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Siddu-2308/leetcode2/tree/master/2187-minimum-time-to-complete-trips) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Siddu-2308/leetcode2/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Hash Table
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Siddu-2308/leetcode2/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/Siddu-2308/leetcode2/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Siddu-2308/leetcode2/tree/master/0876-middle-of-the-linked-list) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Sorting
 |  |
 | ------- |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 | [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Math
 |  |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Siddu-2308/leetcode2/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/Siddu-2308/leetcode2/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Siddu-2308/leetcode2/tree/master/1248-count-number-of-nice-subarrays) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -274,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
 | [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 | [1710-maximum-units-on-a-truck](https://github.com/Siddu-2308/leetcode2/tree/master/1710-maximum-units-on-a-truck) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -307,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Siddu-2308/leetcode2/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 | [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Siddu-2308/leetcode2/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Quickselect
 |  |
 | ------- |
