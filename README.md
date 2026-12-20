@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Siddu-2308/leetcode2/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Siddu-2308/leetcode2/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0503-next-greater-element-ii) |
+| [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 | [0643-maximum-average-subarray-i](https://github.com/Siddu-2308/leetcode2/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Siddu-2308/leetcode2/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Siddu-2308/leetcode2/tree/master/0713-subarray-product-less-than-k) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddu-2308/leetcode2/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Siddu-2308/leetcode2/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/Siddu-2308/leetcode2/tree/master/2780-minimum-index-of-a-valid-split) |
 ## Math
 |  |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Siddu-2308/leetcode2/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/Siddu-2308/leetcode2/tree/master/0179-largest-number) |
+| [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddu-2308/leetcode2/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/Siddu-2308/leetcode2/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Siddu-2308/leetcode2/tree/master/0347-top-k-frequent-elements) |
+| [0630-course-schedule-iii](https://github.com/Siddu-2308/leetcode2/tree/master/0630-course-schedule-iii) |
 ## Quickselect
 |  |
 | ------- |
