@@ -20,7 +20,7 @@ public:
         if (!root) return true;
         int lh = height(root->left);
         int rh = height(root->right);
-        if (abs(lh - rh) > 1) return false;
-        return isBalanced(root->left) && isBalanced(root->right);
+        //if (abs(lh - rh) > 1) return false;
+        return (abs(lh - rh) <= 1) && isBalanced(root->left) && isBalanced(root->right);
     }
 };
